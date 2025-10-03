@@ -1,0 +1,12 @@
+Linear SVM Accuracy: 0.956140350877193
+Confusion Matrix (Linear):
+[[68  3]
+ [ 2 41]]
+
+RBF SVM Accuracy: 0.9649122807017544
+Confusion Matrix (RBF):
+[[69  2]
+ [ 2 41]]
+
+Linear SVM CV Accuracy: 0.9736531594472908
+RBF SVM CV Accuracy: 0.9543083372147182
